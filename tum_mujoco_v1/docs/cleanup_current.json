@@ -1,0 +1,150 @@
+{
+  "removed": [
+    {
+      "path": "audit_large_disturbance.py",
+      "bytes": 1863,
+      "reason": "Obsolete early runner/diagnostic or timestep benchmark; superseded by balance runner and retained integration checks"
+    },
+    {
+      "path": "diagnose_contact.py",
+      "bytes": 5631,
+      "reason": "Obsolete early runner/diagnostic or timestep benchmark; superseded by balance runner and retained integration checks"
+    },
+    {
+      "path": "inspect_steering_motion.py",
+      "bytes": 2471,
+      "reason": "Obsolete early runner/diagnostic or timestep benchmark; superseded by balance runner and retained integration checks"
+    },
+    {
+      "path": "interactive_steering.py",
+      "bytes": 10749,
+      "reason": "Obsolete early runner/diagnostic or timestep benchmark; superseded by balance runner and retained integration checks"
+    },
+    {
+      "path": "run_straight.py",
+      "bytes": 10832,
+      "reason": "Obsolete early runner/diagnostic or timestep benchmark; superseded by balance runner and retained integration checks"
+    },
+    {
+      "path": "run_disturbance.py",
+      "bytes": 8589,
+      "reason": "Obsolete early runner/diagnostic or timestep benchmark; superseded by balance runner and retained integration checks"
+    },
+    {
+      "path": "view_dynamic.py",
+      "bytes": 598,
+      "reason": "Obsolete early runner/diagnostic or timestep benchmark; superseded by balance runner and retained integration checks"
+    },
+    {
+      "path": "view_model.py",
+      "bytes": 2187,
+      "reason": "Obsolete early runner/diagnostic or timestep benchmark; superseded by balance runner and retained integration checks"
+    },
+    {
+      "path": "visual_guides.py",
+      "bytes": 2936,
+      "reason": "Obsolete early runner/diagnostic or timestep benchmark; superseded by balance runner and retained integration checks"
+    },
+    {
+      "path": "check_steering.py",
+      "bytes": 1398,
+      "reason": "Obsolete early runner/diagnostic or timestep benchmark; superseded by balance runner and retained integration checks"
+    },
+    {
+      "path": "check_tire_forces.py",
+      "bytes": 4231,
+      "reason": "Obsolete early runner/diagnostic or timestep benchmark; superseded by balance runner and retained integration checks"
+    },
+    {
+      "path": "check_tire_performance.py",
+      "bytes": 2910,
+      "reason": "Obsolete early runner/diagnostic or timestep benchmark; superseded by balance runner and retained integration checks"
+    },
+    {
+      "path": "check_balance_stability.py",
+      "bytes": 5688,
+      "reason": "Obsolete early runner/diagnostic or timestep benchmark; superseded by balance runner and retained integration checks"
+    },
+    {
+      "path": "check_dynamic.py",
+      "bytes": 1752,
+      "reason": "Obsolete early runner/diagnostic or timestep benchmark; superseded by balance runner and retained integration checks"
+    },
+    {
+      "path": "MUJOCO_LOG.TXT",
+      "bytes": 118,
+      "reason": "Obsolete early runner/diagnostic or timestep benchmark; superseded by balance runner and retained integration checks"
+    },
+    {
+      "path": "benchmarks",
+      "bytes": 12841,
+      "reason": "Obsolete early runner/diagnostic or timestep benchmark; superseded by balance runner and retained integration checks"
+    },
+    {
+      "path": "open_disturbance.sh",
+      "bytes": 163,
+      "reason": "Obsolete early runner/diagnostic or timestep benchmark; superseded by balance runner and retained integration checks"
+    },
+    {
+      "path": "open_dynamic.sh",
+      "bytes": 258,
+      "reason": "Obsolete early runner/diagnostic or timestep benchmark; superseded by balance runner and retained integration checks"
+    },
+    {
+      "path": "open_interactive.sh",
+      "bytes": 274,
+      "reason": "Obsolete early runner/diagnostic or timestep benchmark; superseded by balance runner and retained integration checks"
+    },
+    {
+      "path": "open_steering.sh",
+      "bytes": 142,
+      "reason": "Obsolete early runner/diagnostic or timestep benchmark; superseded by balance runner and retained integration checks"
+    },
+    {
+      "path": "open_straight.sh",
+      "bytes": 258,
+      "reason": "Obsolete early runner/diagnostic or timestep benchmark; superseded by balance runner and retained integration checks"
+    },
+    {
+      "path": "open_suspension.sh",
+      "bytes": 144,
+      "reason": "Obsolete early runner/diagnostic or timestep benchmark; superseded by balance runner and retained integration checks"
+    },
+    {
+      "path": "open_viewer.sh",
+      "bytes": 254,
+      "reason": "Obsolete early runner/diagnostic or timestep benchmark; superseded by balance runner and retained integration checks"
+    }
+  ],
+  "moved": [
+    {
+      "from": "check_balance_actuation.py",
+      "to": "tests/check_balance_actuation.py"
+    },
+    {
+      "from": "check_controller_feasibility.py",
+      "to": "tests/check_controller_feasibility.py"
+    },
+    {
+      "from": "check_crash_contact.py",
+      "to": "tests/check_crash_contact.py"
+    },
+    {
+      "from": "check_fall_behavior.py",
+      "to": "tests/check_fall_behavior.py"
+    },
+    {
+      "from": "check_source_tire.py",
+      "to": "tests/check_source_tire.py"
+    },
+    {
+      "from": "check_suspension.py",
+      "to": "tests/check_suspension.py"
+    },
+    {
+      "from": "check_tire_effects.py",
+      "to": "tests/check_tire_effects.py"
+    }
+  ],
+  "kept": "Original TUM source, assets/configs/model generation chain, core physics, key reports and controller checks"
+}

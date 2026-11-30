@@ -1,0 +1,53 @@
+iim42652_gyro:
+  ros__parameters:
+    spi_bus: 0
+    spi_device: 0  # CE0: /dev/spidev0.0
+    spi_speed_hz: 100000
+    frame_id: imu_link
+    full_scale_dps: 250.0
+    odr_hz: 100.0
+    gyro_bias_rad_s: [0.0, 0.0, 0.0]
+    angular_velocity_variance: 0.0  # all-zero covariance means unknown
+    integration_max_dt: 0.1  # seconds; skip intervals longer than this
+    integration_reference_frame: imu_initial
+    raw_topic: motorcycle/imu/data_raw
+    integrated_orientation_topic: motorcycle/imu/orientation_integrated
+    angles_topic: motorcycle/imu/angles_integrated
+    angular_velocity_topic: motorcycle/imu/angular_velocity
+    filtered_angular_velocity_topic: motorcycle/imu/angular_velocity_filtered
+    reset_service: motorcycle/imu/reset_integrated_orientation
+    gyro_filter_enabled: true
+    gyro_filter_cutoff_hz: 10.0  # Must be below odr_hz / 2 when enabled
+    integration_use_filtered_gyro: false  # Preserve existing angle integration by default
+
+imu_attitude_estimator:
+  ros__parameters:
+    raw_topic: motorcycle/imu/data_raw
+    data_topic: motorcycle/imu/data
+    orientation_topic: motorcycle/imu/attitude
+    rpy_topic: motorcycle/imu/rpy
+    status_topic: motorcycle/imu/attitude_status
+    correction_gain: 1.0
+    max_dt: 0.1
+    gravity_tolerance: 0.15
+    orientation_variance: 0.0  # Unknown until dynamic validation provides a value
+
+imu_ekf:
+  ros__parameters:
+    raw_topic: motorcycle/imu/data_raw
+    data_topic: motorcycle/imu/data
+    orientation_topic: motorcycle/imu/attitude
+    rpy_topic: motorcycle/imu/rpy
+    status_topic: motorcycle/imu/attitude_status
+    bias_topic: motorcycle/imu/gyro_bias_estimate
+    reset_service: motorcycle/imu/ekf/reset
+    max_dt: 0.1
+    gravity_tolerance: 0.15
+    gyro_noise_std_rad_s_sqrt_hz: 0.01
+    gyro_bias_random_walk_std_rad_s2_sqrt_hz: 0.0005
+    accel_direction_std: 0.05
+    initial_tilt_std_rad: 0.0872665
+    initial_yaw_std_rad: 3.14159
+    initial_bias_std_rad_s: 0.02
+    max_abs_bias_rad_s: 0.2
+    validated_for_control: false  # Must stay false until mounted dynamic validation.

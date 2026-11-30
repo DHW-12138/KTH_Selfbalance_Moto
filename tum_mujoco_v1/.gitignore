@@ -1,0 +1,23 @@
+# Python environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# MuJoCo logs
+MUJOCO_LOG.TXT
+
+# Generated experiment outputs; retain the results guide
+/results/**
+!/results/README.md
+
+# ROS2 / colcon build outputs
+build/
+install/
+log/
+
+# Local editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

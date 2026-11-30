@@ -1,0 +1,1086 @@
+[
+  {
+    "controller": "zero",
+    "speed": 1.5,
+    "max_recovered_Nm": 0.0,
+    "first_failure_Nm": 6.25,
+    "censored": false,
+    "history": [
+      [
+        400.0,
+        false
+      ],
+      [
+        200.0,
+        false
+      ],
+      [
+        100.0,
+        false
+      ],
+      [
+        50.0,
+        false
+      ],
+      [
+        25.0,
+        false
+      ],
+      [
+        12.5,
+        false
+      ],
+      [
+        6.25,
+        false
+      ]
+    ]
+  },
+  {
+    "controller": "lqi_untuned",
+    "speed": 1.5,
+    "max_recovered_Nm": 0.0,
+    "first_failure_Nm": 6.25,
+    "censored": false,
+    "history": [
+      [
+        400.0,
+        false
+      ],
+      [
+        200.0,
+        false
+      ],
+      [
+        100.0,
+        false
+      ],
+      [
+        50.0,
+        false
+      ],
+      [
+        25.0,
+        false
+      ],
+      [
+        12.5,
+        false
+      ],
+      [
+        6.25,
+        false
+      ]
+    ]
+  },
+  {
+    "controller": "lqr_existing",
+    "speed": 1.5,
+    "max_recovered_Nm": 0.0,
+    "first_failure_Nm": 6.25,
+    "censored": false,
+    "history": [
+      [
+        400.0,
+        false
+      ],
+      [
+        200.0,
+        false
+      ],
+      [
+        100.0,
+        false
+      ],
+      [
+        50.0,
+        false
+      ],
+      [
+        25.0,
+        false
+      ],
+      [
+        12.5,
+        false
+      ],
+      [
+        6.25,
+        false
+      ]
+    ]
+  },
+  {
+    "controller": "lqi_tuned",
+    "speed": 1.5,
+    "max_recovered_Nm": 31.25,
+    "first_failure_Nm": 37.5,
+    "censored": false,
+    "history": [
+      [
+        400.0,
+        false
+      ],
+      [
+        200.0,
+        false
+      ],
+      [
+        100.0,
+        false
+      ],
+      [
+        50.0,
+        false
+      ],
+      [
+        25.0,
+        true
+      ],
+      [
+        37.5,
+        false
+      ],
+      [
+        31.25,
+        true
+      ]
+    ]
+  },
+  {
+    "controller": "lqi_tuned",
+    "speed": 2.0,
+    "max_recovered_Nm": 106.25,
+    "first_failure_Nm": 112.5,
+    "censored": false,
+    "history": [
+      [
+        400.0,
+        false
+      ],
+      [
+        200.0,
+        false
+      ],
+      [
+        100.0,
+        true
+      ],
+      [
+        150.0,
+        false
+      ],
+      [
+        125.0,
+        false
+      ],
+      [
+        112.5,
+        false
+      ],
+      [
+        106.25,
+        true
+      ]
+    ]
+  },
+  {
+    "controller": "zero",
+    "speed": 2.0,
+    "max_recovered_Nm": 0.0,
+    "first_failure_Nm": 6.25,
+    "censored": false,
+    "history": [
+      [
+        400.0,
+        false
+      ],
+      [
+        200.0,
+        false
+      ],
+      [
+        100.0,
+        false
+      ],
+      [
+        50.0,
+        false
+      ],
+      [
+        25.0,
+        false
+      ],
+      [
+        12.5,
+        false
+      ],
+      [
+        6.25,
+        false
+      ]
+    ]
+  },
+  {
+    "controller": "lqr_existing",
+    "speed": 2.0,
+    "max_recovered_Nm": 125.0,
+    "first_failure_Nm": 131.25,
+    "censored": false,
+    "history": [
+      [
+        400.0,
+        false
+      ],
+      [
+        200.0,
+        false
+      ],
+      [
+        100.0,
+        true
+      ],
+      [
+        150.0,
+        false
+      ],
+      [
+        125.0,
+        true
+      ],
+      [
+        137.5,
+        false
+      ],
+      [
+        131.25,
+        false
+      ]
+    ]
+  },
+  {
+    "controller": "lqi_untuned",
+    "speed": 2.0,
+    "max_recovered_Nm": 0.0,
+    "first_failure_Nm": 6.25,
+    "censored": false,
+    "history": [
+      [
+        400.0,
+        false
+      ],
+      [
+        200.0,
+        false
+      ],
+      [
+        100.0,
+        false
+      ],
+      [
+        50.0,
+        false
+      ],
+      [
+        25.0,
+        false
+      ],
+      [
+        12.5,
+        false
+      ],
+      [
+        6.25,
+        false
+      ]
+    ]
+  },
+  {
+    "controller": "lqi_tuned",
+    "speed": 3.0,
+    "max_recovered_Nm": 112.5,
+    "first_failure_Nm": 118.75,
+    "censored": false,
+    "history": [
+      [
+        400.0,
+        false
+      ],
+      [
+        200.0,
+        false
+      ],
+      [
+        100.0,
+        true
+      ],
+      [
+        150.0,
+        false
+      ],
+      [
+        125.0,
+        false
+      ],
+      [
+        112.5,
+        true
+      ],
+      [
+        118.75,
+        false
+      ]
+    ]
+  },
+  {
+    "controller": "zero",
+    "speed": 3.0,
+    "max_recovered_Nm": 0.0,
+    "first_failure_Nm": 6.25,
+    "censored": false,
+    "history": [
+      [
+        400.0,
+        false
+      ],
+      [
+        200.0,
+        false
+      ],
+      [
+        100.0,
+        false
+      ],
+      [
+        50.0,
+        false
+      ],
+      [
+        25.0,
+        false
+      ],
+      [
+        12.5,
+        false
+      ],
+      [
+        6.25,
+        false
+      ]
+    ]
+  },
+  {
+    "controller": "lqi_untuned",
+    "speed": 3.0,
+    "max_recovered_Nm": 0.0,
+    "first_failure_Nm": 6.25,
+    "censored": false,
+    "history": [
+      [
+        400.0,
+        false
+      ],
+      [
+        200.0,
+        false
+      ],
+      [
+        100.0,
+        false
+      ],
+      [
+        50.0,
+        false
+      ],
+      [
+        25.0,
+        false
+      ],
+      [
+        12.5,
+        false
+      ],
+      [
+        6.25,
+        false
+      ]
+    ]
+  },
+  {
+    "controller": "lqr_existing",
+    "speed": 3.0,
+    "max_recovered_Nm": 143.75,
+    "first_failure_Nm": 150.0,
+    "censored": false,
+    "history": [
+      [
+        400.0,
+        false
+      ],
+      [
+        200.0,
+        false
+      ],
+      [
+        100.0,
+        true
+      ],
+      [
+        150.0,
+        false
+      ],
+      [
+        125.0,
+        true
+      ],
+      [
+        137.5,
+        true
+      ],
+      [
+        143.75,
+        true
+      ]
+    ]
+  },
+  {
+    "controller": "lqi_tuned",
+    "speed": 4.0,
+    "max_recovered_Nm": 118.75,
+    "first_failure_Nm": 125.0,
+    "censored": false,
+    "history": [
+      [
+        400.0,
+        false
+      ],
+      [
+        200.0,
+        false
+      ],
+      [
+        100.0,
+        true
+      ],
+      [
+        150.0,
+        false
+      ],
+      [
+        125.0,
+        false
+      ],
+      [
+        112.5,
+        true
+      ],
+      [
+        118.75,
+        true
+      ]
+    ]
+  },
+  {
+    "controller": "zero",
+    "speed": 4.0,
+    "max_recovered_Nm": 0.0,
+    "first_failure_Nm": 6.25,
+    "censored": false,
+    "history": [
+      [
+        400.0,
+        false
+      ],
+      [
+        200.0,
+        false
+      ],
+      [
+        100.0,
+        false
+      ],
+      [
+        50.0,
+        false
+      ],
+      [
+        25.0,
+        false
+      ],
+      [
+        12.5,
+        false
+      ],
+      [
+        6.25,
+        false
+      ]
+    ]
+  },
+  {
+    "controller": "lqr_existing",
+    "speed": 4.0,
+    "max_recovered_Nm": 162.5,
+    "first_failure_Nm": 168.75,
+    "censored": false,
+    "history": [
+      [
+        400.0,
+        false
+      ],
+      [
+        200.0,
+        false
+      ],
+      [
+        100.0,
+        true
+      ],
+      [
+        150.0,
+        true
+      ],
+      [
+        175.0,
+        false
+      ],
+      [
+        162.5,
+        true
+      ],
+      [
+        168.75,
+        false
+      ]
+    ]
+  },
+  {
+    "controller": "lqi_untuned",
+    "speed": 4.0,
+    "max_recovered_Nm": 0.0,
+    "first_failure_Nm": 6.25,
+    "censored": false,
+    "history": [
+      [
+        400.0,
+        false
+      ],
+      [
+        200.0,
+        false
+      ],
+      [
+        100.0,
+        false
+      ],
+      [
+        50.0,
+        false
+      ],
+      [
+        25.0,
+        false
+      ],
+      [
+        12.5,
+        false
+      ],
+      [
+        6.25,
+        false
+      ]
+    ]
+  },
+  {
+    "controller": "lqi_tuned",
+    "speed": 6.0,
+    "max_recovered_Nm": 112.5,
+    "first_failure_Nm": 118.75,
+    "censored": false,
+    "history": [
+      [
+        400.0,
+        false
+      ],
+      [
+        200.0,
+        false
+      ],
+      [
+        100.0,
+        true
+      ],
+      [
+        150.0,
+        false
+      ],
+      [
+        125.0,
+        false
+      ],
+      [
+        112.5,
+        true
+      ],
+      [
+        118.75,
+        false
+      ]
+    ]
+  },
+  {
+    "controller": "zero",
+    "speed": 6.0,
+    "max_recovered_Nm": 0.0,
+    "first_failure_Nm": 6.25,
+    "censored": false,
+    "history": [
+      [
+        400.0,
+        false
+      ],
+      [
+        200.0,
+        false
+      ],
+      [
+        100.0,
+        false
+      ],
+      [
+        50.0,
+        false
+      ],
+      [
+        25.0,
+        false
+      ],
+      [
+        12.5,
+        false
+      ],
+      [
+        6.25,
+        false
+      ]
+    ]
+  },
+  {
+    "controller": "lqi_untuned",
+    "speed": 6.0,
+    "max_recovered_Nm": 56.25,
+    "first_failure_Nm": 62.5,
+    "censored": false,
+    "history": [
+      [
+        400.0,
+        false
+      ],
+      [
+        200.0,
+        false
+      ],
+      [
+        100.0,
+        false
+      ],
+      [
+        50.0,
+        true
+      ],
+      [
+        75.0,
+        false
+      ],
+      [
+        62.5,
+        false
+      ],
+      [
+        56.25,
+        true
+      ]
+    ]
+  },
+  {
+    "controller": "lqr_existing",
+    "speed": 6.0,
+    "max_recovered_Nm": 268.75,
+    "first_failure_Nm": 275.0,
+    "censored": false,
+    "history": [
+      [
+        400.0,
+        false
+      ],
+      [
+        200.0,
+        true
+      ],
+      [
+        300.0,
+        false
+      ],
+      [
+        250.0,
+        true
+      ],
+      [
+        275.0,
+        false
+      ],
+      [
+        262.5,
+        true
+      ],
+      [
+        268.75,
+        true
+      ]
+    ]
+  },
+  {
+    "controller": "lqr_existing",
+    "speed": 8.0,
+    "max_recovered_Nm": 400.0,
+    "censored": true,
+    "history": [
+      [
+        400.0,
+        true
+      ]
+    ]
+  },
+  {
+    "controller": "lqi_tuned",
+    "speed": 8.0,
+    "max_recovered_Nm": 125.0,
+    "first_failure_Nm": 131.25,
+    "censored": false,
+    "history": [
+      [
+        400.0,
+        false
+      ],
+      [
+        200.0,
+        false
+      ],
+      [
+        100.0,
+        true
+      ],
+      [
+        150.0,
+        false
+      ],
+      [
+        125.0,
+        true
+      ],
+      [
+        137.5,
+        false
+      ],
+      [
+        131.25,
+        false
+      ]
+    ]
+  },
+  {
+    "controller": "lqi_untuned",
+    "speed": 8.0,
+    "max_recovered_Nm": 56.25,
+    "first_failure_Nm": 62.5,
+    "censored": false,
+    "history": [
+      [
+        400.0,
+        false
+      ],
+      [
+        200.0,
+        false
+      ],
+      [
+        100.0,
+        false
+      ],
+      [
+        50.0,
+        true
+      ],
+      [
+        75.0,
+        false
+      ],
+      [
+        62.5,
+        false
+      ],
+      [
+        56.25,
+        true
+      ]
+    ]
+  },
+  {
+    "controller": "zero",
+    "speed": 8.0,
+    "max_recovered_Nm": 225.0,
+    "first_failure_Nm": 231.25,
+    "censored": false,
+    "history": [
+      [
+        400.0,
+        false
+      ],
+      [
+        200.0,
+        true
+      ],
+      [
+        300.0,
+        false
+      ],
+      [
+        250.0,
+        false
+      ],
+      [
+        225.0,
+        true
+      ],
+      [
+        237.5,
+        false
+      ],
+      [
+        231.25,
+        false
+      ]
+    ]
+  },
+  {
+    "controller": "lqr_existing",
+    "speed": 10.0,
+    "max_recovered_Nm": 400.0,
+    "censored": true,
+    "history": [
+      [
+        400.0,
+        true
+      ]
+    ]
+  },
+  {
+    "controller": "lqi_tuned",
+    "speed": 10.0,
+    "max_recovered_Nm": 143.75,
+    "first_failure_Nm": 150.0,
+    "censored": false,
+    "history": [
+      [
+        400.0,
+        false
+      ],
+      [
+        200.0,
+        false
+      ],
+      [
+        100.0,
+        true
+      ],
+      [
+        150.0,
+        false
+      ],
+      [
+        125.0,
+        true
+      ],
+      [
+        137.5,
+        true
+      ],
+      [
+        143.75,
+        true
+      ]
+    ]
+  },
+  {
+    "controller": "lqi_untuned",
+    "speed": 10.0,
+    "max_recovered_Nm": 56.25,
+    "first_failure_Nm": 62.5,
+    "censored": false,
+    "history": [
+      [
+        400.0,
+        false
+      ],
+      [
+        200.0,
+        false
+      ],
+      [
+        100.0,
+        false
+      ],
+      [
+        50.0,
+        true
+      ],
+      [
+        75.0,
+        false
+      ],
+      [
+        62.5,
+        false
+      ],
+      [
+        56.25,
+        true
+      ]
+    ]
+  },
+  {
+    "controller": "lqi_tuned",
+    "speed": 12.5,
+    "max_recovered_Nm": 400.0,
+    "censored": true,
+    "history": [
+      [
+        400.0,
+        true
+      ]
+    ]
+  },
+  {
+    "controller": "lqr_existing",
+    "speed": 12.5,
+    "max_recovered_Nm": 400.0,
+    "censored": true,
+    "history": [
+      [
+        400.0,
+        true
+      ]
+    ]
+  },
+  {
+    "controller": "zero",
+    "speed": 10.0,
+    "max_recovered_Nm": 18.75,
+    "first_failure_Nm": 25.0,
+    "censored": false,
+    "history": [
+      [
+        400.0,
+        false
+      ],
+      [
+        200.0,
+        false
+      ],
+      [
+        100.0,
+        false
+      ],
+      [
+        50.0,
+        false
+      ],
+      [
+        25.0,
+        false
+      ],
+      [
+        12.5,
+        true
+      ],
+      [
+        18.75,
+        true
+      ]
+    ]
+  },
+  {
+    "controller": "zero",
+    "speed": 12.5,
+    "max_recovered_Nm": 6.25,
+    "first_failure_Nm": 12.5,
+    "censored": false,
+    "history": [
+      [
+        400.0,
+        false
+      ],
+      [
+        200.0,
+        false
+      ],
+      [
+        100.0,
+        false
+      ],
+      [
+        50.0,
+        false
+      ],
+      [
+        25.0,
+        false
+      ],
+      [
+        12.5,
+        false
+      ],
+      [
+        6.25,
+        true
+      ]
+    ]
+  },
+  {
+    "controller": "lqi_untuned",
+    "speed": 12.5,
+    "max_recovered_Nm": 62.5,
+    "first_failure_Nm": 68.75,
+    "censored": false,
+    "history": [
+      [
+        400.0,
+        false
+      ],
+      [
+        200.0,
+        false
+      ],
+      [
+        100.0,
+        false
+      ],
+      [
+        50.0,
+        true
+      ],
+      [
+        75.0,
+        false
+      ],
+      [
+        62.5,
+        true
+      ],
+      [
+        68.75,
+        false
+      ]
+    ]
+  }
+]

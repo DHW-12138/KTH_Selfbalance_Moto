@@ -1,0 +1,9 @@
+display_keys: true
+group_namespaces: true
+ignore:
+  nodes:
+    - /Graph_generator
+  topics: []
+  services:
+    - .*/get_type_description
+  actions: []

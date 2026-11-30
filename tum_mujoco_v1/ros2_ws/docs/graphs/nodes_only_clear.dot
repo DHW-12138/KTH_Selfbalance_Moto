@@ -1,0 +1,103 @@
+digraph bike_nodes_only {
+  graph [
+    rankdir=LR,
+    newrank=true,
+    splines=spline,
+    overlap=false,
+    nodesep=0.85,
+    ranksep=1.35,
+    pad=0.35,
+    bgcolor="white",
+    fontname="DejaVu Sans",
+    fontsize=22,
+    label="Self-Balancing Motorcycle — Node Communication Graph",
+    labelloc=t,
+    labeljust=c
+  ];
+
+  node [
+    shape=box,
+    style="rounded,filled",
+    fontname="DejaVu Sans",
+    fontsize=16,
+    margin="0.20,0.14",
+    penwidth=1.6,
+    color="#334155"
+  ];
+
+  edge [
+    fontname="DejaVu Sans",
+    fontsize=12,
+    color="#475569",
+    fontcolor="#0f172a",
+    penwidth=1.7,
+    arrowsize=0.85
+  ];
+
+  subgraph cluster_sensing {
+    label="Sensing drivers";
+    labelloc=t;
+    style="rounded,filled";
+    color="#93c5fd";
+    fillcolor="#eff6ff";
+    penwidth=1.5;
+
+    imu [label="/imu_node\nIMU driver", fillcolor="#dbeafe"];
+    speed [label="/speed_node\nSpeed driver", fillcolor="#dbeafe"];
+    { rank=same; imu; speed; }
+  }
+
+  subgraph cluster_core {
+    label="Control and supervision";
+    labelloc=t;
+    style="rounded,filled";
+    color="#c4b5fd";
+    fillcolor="#f5f3ff";
+    penwidth=1.5;
+
+    balance [
+      label="/balance_controller_node\n100 Hz balance control",
+      fillcolor="#ffedd5",
+      color="#f97316",
+      penwidth=2.2
+    ];
+    supervisor [
+      label="/supervisor_node\nMode and safety supervision",
+      fillcolor="#ede9fe",
+      color="#7c3aed",
+      penwidth=2.2
+    ];
+    { rank=same; balance; supervisor; }
+  }
+
+  subgraph cluster_actuation {
+    label="Actuation drivers";
+    labelloc=t;
+    style="rounded,filled";
+    color="#86efac";
+    fillcolor="#f0fdf4";
+    penwidth=1.5;
+
+    steering [label="/steering_actuator_node\nSteering driver", fillcolor="#dcfce7"];
+    support [label="/support_wheel_node\nSupport-wheel driver", fillcolor="#dcfce7"];
+    drive [label="/drive_node\nDrive driver", fillcolor="#dcfce7"];
+    { rank=same; steering; support; drive; }
+  }
+
+  imu -> balance [label="/imu/data"];
+  imu -> supervisor [label="/imu/data"];
+  speed -> balance [label="/vehicle/speed"];
+  speed -> supervisor [label="/vehicle/speed"];
+
+  supervisor -> balance [label="/supervisor/mode", color="#7c3aed", penwidth=2.0];
+
+  balance -> steering [label="/steering/command", color="#ea580c", penwidth=2.0];
+  steering -> balance [label="/steering/state"];
+  steering -> supervisor [label="/steering/state"];
+
+  supervisor -> support [label="/support_wheel/command", color="#7c3aed"];
+  support -> supervisor [label="/support_wheel/state"];
+
+  supervisor -> drive [label="/drive/speed_setpoint", color="#7c3aed"];
+  drive -> supervisor [label="/drive/state"];
+}

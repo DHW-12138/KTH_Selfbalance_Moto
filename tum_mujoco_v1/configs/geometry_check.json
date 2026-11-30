@@ -1,0 +1,15 @@
+{
+  "mass_kg": 175.0,
+  "front_axle_world_m": [
+    0.7320880000000001,
+    0.0,
+    0.282021
+  ],
+  "rear_axle_world_m": [
+    -0.6779,
+    0.0,
+    0.29699999999999993
+  ],
+  "geometric_wheelbase_m": 1.409988,
+  "note": "Wheelbase calculated from actual source frames, not top-level nominal wheelbase."
+}

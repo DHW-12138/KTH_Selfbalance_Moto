@@ -1,0 +1,515 @@
+{
+  "removed_bytes": 23684223,
+  "removed": [
+    {
+      "path": "results/basic_tires_regression",
+      "reason": "Superseded development-stage output",
+      "bytes": 40754
+    },
+    {
+      "path": "results/contact_diagnosis",
+      "reason": "Superseded development-stage output",
+      "bytes": 112206
+    },
+    {
+      "path": "results/deformation_comparison",
+      "reason": "Superseded development-stage output",
+      "bytes": 259374
+    },
+    {
+      "path": "results/deformation_refined",
+      "reason": "Superseded development-stage output",
+      "bytes": 250975
+    },
+    {
+      "path": "results/deformation_speed10",
+      "reason": "Superseded development-stage output",
+      "bytes": 1258031
+    },
+    {
+      "path": "results/deformation_speed20",
+      "reason": "Superseded development-stage output",
+      "bytes": 400938
+    },
+    {
+      "path": "results/deformation_speed5",
+      "reason": "Superseded development-stage output",
+      "bytes": 325826
+    },
+    {
+      "path": "results/deformation_speed5_refined",
+      "reason": "Superseded development-stage output",
+      "bytes": 135911
+    },
+    {
+      "path": "results/large_disturbance_audit",
+      "reason": "Superseded development-stage output",
+      "bytes": 1116904
+    },
+    {
+      "path": "results/passive_before_deformation",
+      "reason": "Superseded development-stage output",
+      "bytes": 1151472
+    },
+    {
+      "path": "results/passive_disturbance",
+      "reason": "Superseded development-stage output",
+      "bytes": 1753398
+    },
+    {
+      "path": "results/passive_refined",
+      "reason": "Superseded development-stage output",
+      "bytes": 134807
+    },
+    {
+      "path": "results/passive_speed20",
+      "reason": "Superseded development-stage output",
+      "bytes": 222622
+    },
+    {
+      "path": "results/passive_speed5",
+      "reason": "Superseded development-stage output",
+      "bytes": 203848
+    },
+    {
+      "path": "results/passive_speed5_refined",
+      "reason": "Superseded development-stage output",
+      "bytes": 96249
+    },
+    {
+      "path": "results/passive_validation_v2",
+      "reason": "Superseded development-stage output",
+      "bytes": 3535943
+    },
+    {
+      "path": "results/steering",
+      "reason": "Superseded development-stage output",
+      "bytes": 297888
+    },
+    {
+      "path": "results/steering_inspection",
+      "reason": "Superseded development-stage output",
+      "bytes": 146885
+    },
+    {
+      "path": "results/steering_rounded",
+      "reason": "Superseded development-stage output",
+      "bytes": 119297
+    },
+    {
+      "path": "results/straight_free",
+      "reason": "Superseded development-stage output",
+      "bytes": 40108
+    },
+    {
+      "path": "results/straight_planar",
+      "reason": "Superseded development-stage output",
+      "bytes": 158711
+    },
+    {
+      "path": "results/strong_disturbance",
+      "reason": "Superseded development-stage output",
+      "bytes": 990584
+    },
+    {
+      "path": "results/suspension_free",
+      "reason": "Superseded development-stage output",
+      "bytes": 106079
+    },
+    {
+      "path": "results/suspension_planar",
+      "reason": "Superseded development-stage output",
+      "bytes": 243752
+    },
+    {
+      "path": "results/tire_force_validation",
+      "reason": "Superseded development-stage output",
+      "bytes": 546652
+    },
+    {
+      "path": "results/tire_forces",
+      "reason": "Superseded development-stage output",
+      "bytes": 181210
+    },
+    {
+      "path": "results/tire_performance.json",
+      "reason": "Old performance output",
+      "bytes": 2378
+    },
+    {
+      "path": "results/recovery_map/screening_archive",
+      "reason": "Superseded early-stop screening archive",
+      "bytes": 153677
+    },
+    {
+      "path": "results/recovery_map/v15_baseline_0_w0.2",
+      "reason": "Outside current 1-10 m/s scope",
+      "bytes": 482173
+    },
+    {
+      "path": "results/recovery_map/v15_lateral_10000_w0.2",
+      "reason": "Outside current 1-10 m/s scope",
+      "bytes": 228489
+    },
+    {
+      "path": "results/recovery_map/v15_lateral_1000_w0.2",
+      "reason": "Outside current 1-10 m/s scope",
+      "bytes": 233053
+    },
+    {
+      "path": "results/recovery_map/v15_lateral_100_w0.2",
+      "reason": "Outside current 1-10 m/s scope",
+      "bytes": 237155
+    },
+    {
+      "path": "results/recovery_map/v15_lateral_11000_w0.2",
+      "reason": "Outside current 1-10 m/s scope",
+      "bytes": 228149
+    },
+    {
+      "path": "results/recovery_map/v15_lateral_11500_w0.2",
+      "reason": "Outside current 1-10 m/s scope",
+      "bytes": 227654
+    },
+    {
+      "path": "results/recovery_map/v15_lateral_12000_w0.2",
+      "reason": "Outside current 1-10 m/s scope",
+      "bytes": 37659
+    },
+    {
+      "path": "results/recovery_map/v15_lateral_16000_w0.2",
+      "reason": "Outside current 1-10 m/s scope",
+      "bytes": 40818
+    },
+    {
+      "path": "results/recovery_map/v15_lateral_4000_w0.2",
+      "reason": "Outside current 1-10 m/s scope",
+      "bytes": 229965
+    },
+    {
+      "path": "results/recovery_map/v15_lateral_8000_w0.2",
+      "reason": "Outside current 1-10 m/s scope",
+      "bytes": 228694
+    },
+    {
+      "path": "results/recovery_map/v15_roll_1000_w0.2",
+      "reason": "Outside current 1-10 m/s scope",
+      "bytes": 229072
+    },
+    {
+      "path": "results/recovery_map/v15_roll_1250_w0.2",
+      "reason": "Outside current 1-10 m/s scope",
+      "bytes": 228895
+    },
+    {
+      "path": "results/recovery_map/v15_roll_1312.5_w0.2",
+      "reason": "Outside current 1-10 m/s scope",
+      "bytes": 229126
+    },
+    {
+      "path": "results/recovery_map/v15_roll_1375_w0.2",
+      "reason": "Outside current 1-10 m/s scope",
+      "bytes": 36957
+    },
+    {
+      "path": "results/recovery_map/v15_roll_1500_w0.2",
+      "reason": "Outside current 1-10 m/s scope",
+      "bytes": 49300
+    },
+    {
+      "path": "results/recovery_map/v15_roll_200_w0.2",
+      "reason": "Outside current 1-10 m/s scope",
+      "bytes": 231266
+    },
+    {
+      "path": "results/recovery_map/v15_roll_20_w0.2",
+      "reason": "Outside current 1-10 m/s scope",
+      "bytes": 235476
+    },
+    {
+      "path": "results/recovery_map/v15_roll_3000_w0.2",
+      "reason": "Outside current 1-10 m/s scope",
+      "bytes": 25869
+    },
+    {
+      "path": "results/recovery_map/v20_baseline_0_w0.2",
+      "reason": "Outside current 1-10 m/s scope",
+      "bytes": 481356
+    },
+    {
+      "path": "results/recovery_map/v20_lateral_1000_w0.2",
+      "reason": "Outside current 1-10 m/s scope",
+      "bytes": 231548
+    },
+    {
+      "path": "results/recovery_map/v20_lateral_1000_w0.5",
+      "reason": "Outside current 1-10 m/s scope",
+      "bytes": 229607
+    },
+    {
+      "path": "results/recovery_map/v20_lateral_100_w0.2",
+      "reason": "Outside current 1-10 m/s scope",
+      "bytes": 235957
+    },
+    {
+      "path": "results/recovery_map/v20_lateral_16000_w0.2",
+      "reason": "Outside current 1-10 m/s scope",
+      "bytes": 225422
+    },
+    {
+      "path": "results/recovery_map/v20_lateral_20000_w0.2",
+      "reason": "Outside current 1-10 m/s scope",
+      "bytes": 226828
+    },
+    {
+      "path": "results/recovery_map/v20_lateral_21000_w0.2",
+      "reason": "Outside current 1-10 m/s scope",
+      "bytes": 37818
+    },
+    {
+      "path": "results/recovery_map/v20_lateral_22000_w0.2",
+      "reason": "Outside current 1-10 m/s scope",
+      "bytes": 39720
+    },
+    {
+      "path": "results/recovery_map/v20_lateral_24000_w0.2",
+      "reason": "Outside current 1-10 m/s scope",
+      "bytes": 28189
+    },
+    {
+      "path": "results/recovery_map/v20_lateral_32000_w0.2",
+      "reason": "Outside current 1-10 m/s scope",
+      "bytes": 29160
+    },
+    {
+      "path": "results/recovery_map/v20_lateral_4000_w0.2",
+      "reason": "Outside current 1-10 m/s scope",
+      "bytes": 228363
+    },
+    {
+      "path": "results/recovery_map/v20_lateral_4000_w0.5",
+      "reason": "Outside current 1-10 m/s scope",
+      "bytes": 226468
+    },
+    {
+      "path": "results/recovery_map/v20_lateral_6000_w0.5",
+      "reason": "Outside current 1-10 m/s scope",
+      "bytes": 225591
+    },
+    {
+      "path": "results/recovery_map/v20_lateral_7000_w0.5",
+      "reason": "Outside current 1-10 m/s scope",
+      "bytes": 225254
+    },
+    {
+      "path": "results/recovery_map/v20_lateral_7500_w0.5",
+      "reason": "Outside current 1-10 m/s scope",
+      "bytes": 225216
+    },
+    {
+      "path": "results/recovery_map/v20_lateral_7750_w0.5",
+      "reason": "Outside current 1-10 m/s scope",
+      "bytes": 225339
+    },
+    {
+      "path": "results/recovery_map/v20_lateral_8000_w0.2",
+      "reason": "Outside current 1-10 m/s scope",
+      "bytes": 226942
+    },
+    {
+      "path": "results/recovery_map/v20_lateral_8000_w0.5",
+      "reason": "Outside current 1-10 m/s scope",
+      "bytes": 45941
+    },
+    {
+      "path": "results/recovery_map/v20_roll_1000_w0.2",
+      "reason": "Outside current 1-10 m/s scope",
+      "bytes": 227048
+    },
+    {
+      "path": "results/recovery_map/v20_roll_1000_w0.5",
+      "reason": "Outside current 1-10 m/s scope",
+      "bytes": 30956
+    },
+    {
+      "path": "results/recovery_map/v20_roll_1250_w0.2",
+      "reason": "Outside current 1-10 m/s scope",
+      "bytes": 226624
+    },
+    {
+      "path": "results/recovery_map/v20_roll_1312.5_w0.2",
+      "reason": "Outside current 1-10 m/s scope",
+      "bytes": 226582
+    },
+    {
+      "path": "results/recovery_map/v20_roll_1375_w0.2",
+      "reason": "Outside current 1-10 m/s scope",
+      "bytes": 33657
+    },
+    {
+      "path": "results/recovery_map/v20_roll_1500_w0.2",
+      "reason": "Outside current 1-10 m/s scope",
+      "bytes": 55110
+    },
+    {
+      "path": "results/recovery_map/v20_roll_200_w0.2",
+      "reason": "Outside current 1-10 m/s scope",
+      "bytes": 229641
+    },
+    {
+      "path": "results/recovery_map/v20_roll_200_w0.5",
+      "reason": "Outside current 1-10 m/s scope",
+      "bytes": 228087
+    },
+    {
+      "path": "results/recovery_map/v20_roll_20_w0.2",
+      "reason": "Outside current 1-10 m/s scope",
+      "bytes": 234315
+    },
+    {
+      "path": "results/recovery_map/v20_roll_3000_w0.2",
+      "reason": "Outside current 1-10 m/s scope",
+      "bytes": 25993
+    },
+    {
+      "path": "results/recovery_map/v20_roll_500_w0.5",
+      "reason": "Outside current 1-10 m/s scope",
+      "bytes": 226767
+    },
+    {
+      "path": "results/recovery_map/v20_roll_750_w0.5",
+      "reason": "Outside current 1-10 m/s scope",
+      "bytes": 226112
+    },
+    {
+      "path": "results/recovery_map/v20_roll_812.5_w0.5",
+      "reason": "Outside current 1-10 m/s scope",
+      "bytes": 226074
+    },
+    {
+      "path": "results/recovery_map/v20_roll_843.75_w0.5",
+      "reason": "Outside current 1-10 m/s scope",
+      "bytes": 57551
+    },
+    {
+      "path": "results/recovery_map/v20_roll_875_w0.5",
+      "reason": "Outside current 1-10 m/s scope",
+      "bytes": 43027
+    },
+    {
+      "path": "check_disturbance_results.py",
+      "reason": "Postprocessor for deleted historical outputs",
+      "bytes": 2961
+    },
+    {
+      "path": "check_deformation_results.py",
+      "reason": "Postprocessor for deleted historical outputs",
+      "bytes": 2351
+    },
+    {
+      "path": "check_passive_validation.py",
+      "reason": "Postprocessor for deleted historical outputs",
+      "bytes": 3249
+    },
+    {
+      "path": "plot_disturbance.py",
+      "reason": "Postprocessor for deleted historical outputs",
+      "bytes": 2873
+    },
+    {
+      "path": "plot_tire_effects.py",
+      "reason": "Postprocessor for deleted historical outputs",
+      "bytes": 1583
+    },
+    {
+      "path": "dynamic_validation.json",
+      "reason": "Old generated validation output; checks can regenerate",
+      "bytes": 461
+    },
+    {
+      "path": "steering_validation.json",
+      "reason": "Old generated validation output; checks can regenerate",
+      "bytes": 1068
+    },
+    {
+      "path": "suspension_validation.json",
+      "reason": "Old generated validation output; checks can regenerate",
+      "bytes": 2770
+    },
+    {
+      "path": "tire_effects_validation.json",
+      "reason": "Old generated validation output; checks can regenerate",
+      "bytes": 554
+    },
+    {
+      "path": "validation.json",
+      "reason": "Old generated validation output; checks can regenerate",
+      "bytes": 244
+    },
+    {
+      "path": "visual_guides_validation.json",
+      "reason": "Old generated validation output; checks can regenerate",
+      "bytes": 488
+    },
+    {
+      "path": "preview_heading_guides.png",
+      "reason": "Historical preview image",
+      "bytes": 54495
+    },
+    {
+      "path": "preview_interactive.png",
+      "reason": "Historical preview image",
+      "bytes": 154574
+    },
+    {
+      "path": "preview_suspension.png",
+      "reason": "Historical preview image",
+      "bytes": 189130
+    },
+    {
+      "path": "results/ros2_bridge/ros_logs",
+      "reason": "Generated ROS internal log cache; named test logs retained",
+      "bytes": 1554
+    },
+    {
+      "path": "results/ros2_pid/ros_logs",
+      "reason": "Generated ROS internal log cache; named test logs retained",
+      "bytes": 504
+    },
+    {
+      "path": "results/ros2_bridge/test_controller.py",
+      "reason": "Generated temporary integration-test controller",
+      "bytes": 69
+    },
+    {
+      "path": "__pycache__",
+      "reason": "Regenerable Python cache",
+      "bytes": 111172
+    },
+    {
+      "path": "benchmarks/__pycache__",
+      "reason": "Regenerable Python cache",
+      "bytes": 11428
+    },
+    {
+      "path": "results/ros2_bridge/__pycache__",
+      "reason": "Regenerable Python cache",
+      "bytes": 416
+    },
+    {
+      "path": "ros2/tcmax_balance_bridge/tcmax_balance_bridge/__pycache__",
+      "reason": "Regenerable Python cache",
+      "bytes": 23767
+    }
+  ],
+  "preserved_result_dirs": [
+    "balance_actuation",
+    "balance_interface",
+    "balance_stability_1ms",
+    "fall_behavior_audit",
+    "recovery_map",
+    "ros2_bridge",
+    "ros2_pid",
+    "source_tire_crash"
+  ]
+}

@@ -1,0 +1,136 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="TUM suspension: front spring and rear closed linkage">
+  <compiler angle="radian" meshdir="../assets" inertiafromgeom="false" />
+  <option gravity="0 0 -9.81" timestep="5e-05" integrator="implicitfast" iterations="100" tolerance="1e-10" />
+  <default>
+    <geom contype="0" conaffinity="0" group="1" />
+    <joint damping="0" stiffness="0" />
+  </default>
+  <visual>
+    <global offwidth="1400" offheight="900" />
+    <headlight ambient=".4 .4 .4" diffuse=".7 .7 .7" />
+  </visual>
+  <asset>
+    <mesh name="front_wheel_tire" file="front_wheel.obj" />
+    <mesh name="rear_wheel_tire" file="rear_wheel.obj" />
+    <texture name="ground" type="2d" builtin="checker" rgb1=".12 .15 .20" rgb2=".18 .22 .28" width="512" height="512" />
+    <material name="ground" texture="ground" texrepeat="4 4" reflectance=".08" />
+  </asset>
+  <worldbody>
+    <light pos="0 -2 4" dir="0 0 -1" directional="true" />
+    <geom name="road" type="plane" size="100 10 .1" material="ground" group="0" contype="1" conaffinity="1" />
+    <body name="chassis" pos="0 0 0.4724" quat="1 0 0 0">
+      <freejoint name="root" />
+      <inertial mass="70.5" pos="0.0233 -0 -0.0276" fullinertia="4.254968253 8.722973861 6.269673294 0 1.039732364 0" />
+      <geom name="frame_tube_0" type="capsule" fromto="-0.1289 0 -0.1116 0.4951 0 0.2766" size="0.027" rgba="0.25 0.30 0.36 1" />
+      <geom name="frame_tube_1" type="capsule" fromto="-0.1289 0 -0.1116 -0.38 0 0.22" size="0.027" rgba="0.25 0.30 0.36 1" />
+      <geom name="frame_tube_2" type="capsule" fromto="-0.38 0 0.22 0.4951 0 0.2766" size="0.027" rgba="0.25 0.30 0.36 1" />
+      <geom name="frame_tube_3" type="capsule" fromto="-0.38 0 0.22 0.15 0 0.24" size="0.027" rgba="0.25 0.30 0.36 1" />
+      <geom name="frame_tube_4" type="capsule" fromto="0.15 0 0.24 0.4951 0 0.2766" size="0.027" rgba="0.25 0.30 0.36 1" />
+      <geom name="frame_cover" type="box" pos="0 0 .07" size=".18 .105 .13" rgba=".06 .38 .52 1" />
+      <geom name="seat" type="box" pos="-.27 0 .28" size=".22 .12 .045" rgba=".12 .13 .15 1" />
+      <body name="rider_lower" pos="-0.3139 0 0.3714" quat="1 0 0 0">
+        <inertial mass="11.414" pos="0 0 0" fullinertia="0.1163 0.0942 0.1036 0 -0.0055 0" />
+        <geom name="rider_hips" type="ellipsoid" size=".13 .13 .09" rgba=".82 .54 .25 1" />
+        <body name="rider_upper" pos="0 0 0" quat="0.9659258263 0 0.2588190451 0">
+          <inertial mass="33.68" pos="0.051 -0 0.2962" fullinertia="0.9163507461 1.347 1.427649254 0 -0.4432025034 0" />
+          <geom name="rider_torso" type="ellipsoid" pos="0.051 -0 0.2962" size=".115 .15 .22" rgba=".85 .58 .28 .8" />
+          <geom name="rider_head" type="sphere" pos="0.051 0 0.5962" size=".09" rgba=".92 .76 .57 1" />
+        </body>
+      </body>
+      <body name="trim_mass" pos="-0.1689 0 0.165" quat="1 0 0 0">
+        <inertial mass="28.906" pos="0 0 0" fullinertia="0.31 0.43 0.31 0 0 0" />
+        <geom type="box" size=".07 .07 .07" rgba=".4 .4 .5 1" />
+      </body>
+      <body name="fork_upper" pos="0.4951 0 0.2766" quat="0.9781454197 0 -0.2079219513 0">
+        <inertial mass="5" pos="0.01999985439 0 0.02700048832" fullinertia="0.2688172043 0.2150537634 0.06989247312 0 0 0" />
+        <geom name="handlebar" type="capsule" fromto="0.09320717802 -0.22 0.1478729927 0.09320717802 0.22 0.1478729927" size="0.018" rgba="0.8 .84 .87 1" />
+        <geom name="handlebar_stem" type="capsule" fromto="0 0 0 0.09320717802 0 0.1478729927" size="0.018" rgba="0.72 .76 .8 1" />
+        <geom name="upper_fork_-1" type="capsule" fromto="0 -0.075 0 0.02654784032 -0.075 -0.2614973538" size="0.025" rgba="0.72 .76 .8 1" />
+        <geom name="upper_fork_1" type="capsule" fromto="0 0.075 0 0.02654784032 0.075 -0.2614973538" size="0.025" rgba="0.72 .76 .8 1" />
+        <body name="fork_lower" pos="0.02654784032 0 -0.2614973538" quat="1 0 0 0">
+          <inertial mass="2.5" pos="-0.02654545407 0 -0.08149914949" fullinertia="0.1153846154 0.09615384615 0.03461538462 0 0 0" />
+          <geom name="lower_fork_-1" type="capsule" fromto="0 -0.075 0 3.027489785e-06 -0.075 -0.2615014512" size="0.03" rgba="0.2 .23 .28 1" />
+          <geom name="lower_fork_1" type="capsule" fromto="0 0.075 0 3.027489785e-06 0.075 -0.2615014512" size="0.03" rgba="0.2 .23 .28 1" />
+          <body name="front_wheel" pos="3.027489785e-06 0 -0.2615014512" quat="0.9781454197 0 0.2079219513 0">
+            <inertial mass="8" pos="0 0 0" fullinertia="0.181512605 0.3253781513 0.181512605 0 0 0" />
+            <joint name="front_wheel_spin" type="hinge" axis="0 1 0" limited="false" />
+            <geom name="front_wheel_tire" type="mesh" mesh="front_wheel_tire" rgba="0.045 0.05 0.065 1" />
+            <geom name="front_wheel_rim" type="cylinder" size="0.1998 0.018" quat="0.7071067812 0.7071067812 0 0" rgba="0.62 0.68 0.74 1" />
+            <geom name="front_wheel_spoke_0" type="capsule" fromto="0 -0.026 0 0.18204 -0.026 0" size="0.006" rgba="0.88 0.9 0.92 1" />
+            <geom name="front_wheel_spoke_1" type="capsule" fromto="0 -0.026 0 0.1287217184 -0.026 0.1287217184" size="0.006" rgba="0.88 0.9 0.92 1" />
+            <geom name="front_wheel_spoke_2" type="capsule" fromto="0 -0.026 0 1.114673517e-17 -0.026 0.18204" size="0.006" rgba="0.88 0.9 0.92 1" />
+            <geom name="front_wheel_spoke_3" type="capsule" fromto="0 -0.026 0 -0.1287217184 -0.026 0.1287217184" size="0.006" rgba="0.88 0.9 0.92 1" />
+            <geom name="front_wheel_spoke_4" type="capsule" fromto="0 -0.026 0 -0.18204 -0.026 2.229347033e-17" size="0.006" rgba="0.88 0.9 0.92 1" />
+            <geom name="front_wheel_spoke_5" type="capsule" fromto="0 -0.026 0 -0.1287217184 -0.026 -0.1287217184" size="0.006" rgba="0.88 0.9 0.92 1" />
+            <geom name="front_wheel_spoke_6" type="capsule" fromto="0 -0.026 0 -3.34402055e-17 -0.026 -0.18204" size="0.006" rgba="0.88 0.9 0.92 1" />
+            <geom name="front_wheel_spoke_7" type="capsule" fromto="0 -0.026 0 0.1287217184 -0.026 -0.1287217184" size="0.006" rgba="0.88 0.9 0.92 1" />
+            <site name="front_wheel_axle" size=".018" rgba="0.2 0.8 1 1" />
+            <geom name="front_wheel_collision" type="cylinder" size="0.2879 0.0225" quat="0.7071067812 0.7071067812 0 0" contype="1" conaffinity="1" group="3" rgba="0 0 0 0" />
+          </body>
+          <joint name="front_susp" type="slide" axis="0 0 1" range="-0.04 0.08" />
+          <site name="front_shock_bottom" pos="0 0 0" size=".009" />
+        </body>
+        <site name="front_shock_top" pos="0.02654784032 0 0.0885026462" size=".009" />
+      </body>
+      <body name="swingarm" pos="-0.1289 0 -0.1116" quat="1 0 0 0">
+        <inertial mass="5" pos="-0.353 -0 -0.0495" fullinertia="0.0125 0.161875 0.161875 0 0 0" />
+        <geom name="swingarm_-1" type="capsule" fromto="0 -0.08 0 -0.549 -0.08 -0.0638" size="0.027" rgba="0.44 .48 .54 1" />
+        <geom name="swingarm_1" type="capsule" fromto="0 0.08 0 -0.549 0.08 -0.0638" size="0.027" rgba="0.44 .48 .54 1" />
+        <body name="rear_wheel" pos="-0.549 0 -0.0638" quat="1 0 0 0">
+          <inertial mass="10" pos="0 0 0" fullinertia="0.2605442177 0.4340136054 0.2605442177 0 0 0" />
+          <joint name="rear_wheel_spin" type="hinge" axis="0 1 0" limited="false" />
+          <geom name="rear_wheel_tire" type="mesh" mesh="rear_wheel_tire" rgba="0.045 0.05 0.065 1" />
+          <geom name="rear_wheel_rim" type="cylinder" size="0.1818 0.018" quat="0.7071067812 0.7071067812 0 0" rgba="0.62 0.68 0.74 1" />
+          <geom name="rear_wheel_spoke_0" type="capsule" fromto="0 -0.026 0 0.16564 -0.026 0" size="0.006" rgba="0.88 0.9 0.92 1" />
+          <geom name="rear_wheel_spoke_1" type="capsule" fromto="0 -0.026 0 0.1171251672 -0.026 0.1171251672" size="0.006" rgba="0.88 0.9 0.92 1" />
+          <geom name="rear_wheel_spoke_2" type="capsule" fromto="0 -0.026 0 1.014252479e-17 -0.026 0.16564" size="0.006" rgba="0.88 0.9 0.92 1" />
+          <geom name="rear_wheel_spoke_3" type="capsule" fromto="0 -0.026 0 -0.1171251672 -0.026 0.1171251672" size="0.006" rgba="0.88 0.9 0.92 1" />
+          <geom name="rear_wheel_spoke_4" type="capsule" fromto="0 -0.026 0 -0.16564 -0.026 2.028504958e-17" size="0.006" rgba="0.88 0.9 0.92 1" />
+          <geom name="rear_wheel_spoke_5" type="capsule" fromto="0 -0.026 0 -0.1171251672 -0.026 -0.1171251672" size="0.006" rgba="0.88 0.9 0.92 1" />
+          <geom name="rear_wheel_spoke_6" type="capsule" fromto="0 -0.026 0 -3.042757437e-17 -0.026 -0.16564" size="0.006" rgba="0.88 0.9 0.92 1" />
+          <geom name="rear_wheel_spoke_7" type="capsule" fromto="0 -0.026 0 0.1171251672 -0.026 -0.1171251672" size="0.006" rgba="0.88 0.9 0.92 1" />
+          <site name="rear_wheel_axle" size=".018" rgba="0.2 0.8 1 1" />
+          <geom name="rear_wheel_collision" type="cylinder" size="0.2999 0.03" quat="0.7071067812 0.7071067812 0 0" contype="1" conaffinity="1" group="3" rgba="0 0 0 0" />
+        </body>
+        <joint name="rear_susp" type="hinge" axis="0 1 0" range="-0.15 0.15" />
+        <site name="rear_pull_joint" pos="-0.1768 0 -0.086" size=".009" />
+      </body>
+      <site name="frame_com" pos="0.0233 -0 -0.0276" size=".022" rgba="1 .25 .25 1" />
+      <site name="steering_head" pos="0.4951 0 0.2766" size=".018" rgba=".2 1 .5 1" />
+      <camera name="side" pos="0 -3.7 .7" xyaxes="1 0 0 0 0 1" />
+      <camera name="overview" pos="2.4 -3.5 1.8" xyaxes="0.83 0.56 0 -0.22 0.32 0.92" />
+      <site name="rear_shock_top" pos="-0.1909 0 0.0164" size=".009" />
+      <body name="rear_rocker" pos="-0.1389 0 -0.2846">
+        <inertial pos="0 0 0" mass="0.001" diaginertia="0.0002 0.0002 0.0002" />
+        <joint name="rocker_angle" type="hinge" axis="0 1 0" limited="false" />
+        <site name="rear_shock_bottom" pos="-0.0947 0 -0.0096" size=".009" />
+        <geom name="pull_arm" type="capsule" fromto="0 0 0 -0.0444 0 -0.0356" size=".01" rgba=".9 .55 .1 1" />
+        <geom name="shock_arm" type="capsule" fromto="0 0 0 -0.0947 0 -0.0096" size=".01" rgba=".9 .55 .1 1" />
+        <body name="rear_pull_rod" pos="-0.0444 0 -0.0356" quat="0.9237241182 0 0.3830584204 0">
+          <inertial pos="-0.08662 0 0" mass="0.001" diaginertia="0.0001 0.0001 0.0001" />
+          <joint name="pull_rod_angle" type="hinge" axis="0 1 0" limited="false" />
+          <site name="pull_rod_end" pos="-0.17324 0 0" size=".009" />
+          <geom name="pull_rod_visual" type="capsule" fromto="0 0 0 -0.17324 0 0" size=".008" rgba=".15 .8 .8 1" />
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <contact>
+    <pair geom1="road" geom2="front_wheel_collision" condim="3" friction="1 1 0.005 0.0001 0.0001" solref="0.01 1" solimp="0.9 0.95 0.001" />
+    <pair geom1="road" geom2="rear_wheel_collision" condim="3" friction="1 1 0.005 0.0001 0.0001" solref="0.01 1" solimp="0.9 0.95 0.001" />
+  </contact>
+  <equality>
+    <connect name="rear_link_closure" site1="pull_rod_end" site2="rear_pull_joint" solref="0.0001 1" solimp=".9999 .9999 .001" />
+  </equality>
+  <tendon>
+    <spatial name="front_shock" stiffness="17000.0" springlength="0.4033117647058823" damping="101.5" width=".012" rgba=".3 1 .4 1">
+      <site site="front_shock_top" />
+      <site site="front_shock_bottom" />
+    </spatial>
+    <spatial name="rear_shock" stiffness="58570.0" springlength="0.3467499568038245" damping="9600.0" width=".012" rgba=".3 1 .4 1">
+      <site site="rear_shock_top" />
+      <site site="rear_shock_bottom" />
+    </spatial>
+  </tendon>
+</mujoco>

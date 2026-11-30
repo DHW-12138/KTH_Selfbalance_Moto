@@ -1,0 +1,11 @@
+{
+  "kp_Nm_rad": 40.0,
+  "ki_Nm_rad_s": 2.0,
+  "kd_Nm_s_rad": 8.0,
+  "target_roll_rad": 0.0,
+  "output_sign": 1.0,
+  "torque_limit_Nm": 10.0,
+  "integral_limit_rad_s": 0.5,
+  "derivative_filter_hz": 20.0,
+  "notes": "Initial connectivity-test gains, not a tuned or validated balance controller. Output is steering-joint torque in Nm."
+}

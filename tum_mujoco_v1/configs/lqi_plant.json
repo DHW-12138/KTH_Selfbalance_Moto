@@ -1,0 +1,26 @@
+{
+  "m_kg": 175.0,
+  "h_m": 0.63,
+  "L_m": 1.347,
+  "b_m": 0.547,
+  "Ixx_kg_m2": 88.24,
+  "caster_rad": 0.4189,
+  "steer_ratio": 0.9135369243014657,
+  "g_m_s2": 9.81,
+  "source": "Measured vehicle (2026-11): 175 kg with battery and rider, CoM 0.80 m behind the front axle and 0.63 m above ground. L = 1.347 m public TC Max wheelbase (not measured); b = L - 0.80. Ixx not measured: taken from the 175 kg simulator (rider + trim mass fitted to the measured CoM); the paper's 1.15*m*h^2 rule gives 79.9.",
+  "simulator_measured": {
+    "m_kg": 175.002,
+    "h_m": 0.6302,
+    "L_m": 1.4161,
+    "b_m": 0.6171,
+    "Ixx_kg_m2": 88.2389,
+    "note": "configs/motorcycle.json with rider_enable and a 28.9 kg trim mass; frame geometry unchanged (1.417 m)"
+  },
+  "previous_101kg_model": {
+    "m_kg": 101.002,
+    "h_m": 0.4576,
+    "L_m": 1.4172,
+    "b_m": 0.6987,
+    "Ixx_kg_m2": 27.488
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "damping_Nm_s_rad": 6.944,
+  "maximum_torque_Nm": 10.0,
+  "notes": "Damping follows TUM steering viscous coefficient. Torque limit is an illustrative test limit, not a measured rider or actuator specification. Pulse defaults are runner arguments."
+}

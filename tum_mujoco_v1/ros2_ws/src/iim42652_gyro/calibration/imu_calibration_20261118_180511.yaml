@@ -1,0 +1,20 @@
+{
+  "iim42652_gyro": {
+    "ros__parameters": {
+      "spi_bus": 0,
+      "spi_device": 0,
+      "spi_speed_hz": 100000,
+      "frame_id": "imu_link",
+      "full_scale_dps": 250.0,
+      "odr_hz": 100.0,
+      "gyro_bias_rad_s": [
+        -0.0026153312660736412,
+        -0.022647096719955996,
+        -0.0005110291449897091
+      ],
+      "angular_velocity_variance": 4.176548876829611e-07,
+      "integration_max_dt": 0.1,
+      "integration_reference_frame": "imu_initial"
+    }
+  }
+}

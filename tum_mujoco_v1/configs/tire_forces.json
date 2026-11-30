@@ -1,0 +1,24 @@
+{
+  "friction_coefficient": 1.0,
+  "speed_regularization_m_s": 0.5,
+  "minimum_normal_load_N": 1.0,
+  "notes": "Original TUM Fx/Fy/Mz nonlinear coupled constitutive expressions, source front/rear camber scalings and zero-camber base Fy in Mz; source lateral relaxation retained. MuJoCo native normal contact, ellipsoid shape, numerical low-speed regularization and mu=1 clipping remain adaptations; not a complete MBSim replica.",
+  "contact_geometry": "Smooth ellipsoid (r, rc, r); nominal TC Max front90/80-17 and rear120/70-17 radii, half nominal widths. Approximate crown, not measured tire profile.",
+  "update_steps": 4,
+  "update_note": "Hold generalized tangential force for four 50us physics steps (0.2ms); refresh every step when wheel longitudinal speed is below 1m/s, and refresh early on lost contact.",
+  "equivalent_deformation": true,
+  "minimum_relaxation_length_m": 0.02,
+  "relaxation_coefficients": {
+    "FW": [
+      8.633e-06,
+      3.725e-08,
+      8.398e-10
+    ],
+    "RW": [
+      9.694e-06,
+      -1.333e-08,
+      1.898e-09
+    ]
+  },
+  "constitutive_model": "tum_source"
+}

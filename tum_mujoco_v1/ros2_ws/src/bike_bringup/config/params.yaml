@@ -1,0 +1,127 @@
+can_bridge:
+  ros__parameters:
+    port: /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0
+    serial_baud: 2000000
+    can_bitrate: 500000
+    receive_frequency_hz: 100.0
+    command_frequency_hz: 10.0
+    speed_poll_frequency_hz: 5.0
+    safety_tx_frequency_hz: 50.0
+    diagnostics_frequency_hz: 2.0
+    brake_manual_service_enabled: false
+    support_poll_hz: 5.0
+    feedback_timeout_s: 1.5
+    command_timeout_s: 0.5
+    safety_heartbeat_timeout_s: 0.15
+    max_speed_kmh: 70.0
+    steering_device_id: -1  # Motion remains disabled until the actual ID is verified.
+    steering_allow_position_commands: false  # experimental; uses CubeMars position-velocity mode
+    steering_min_rad: 0.0
+    steering_max_rad: 0.0
+    steering_feedback_timeout_s: 0.2
+    steering_joint_to_motor_ratio: 1.0  # Replace with measured linkage mapping.
+    steering_joint_offset_rad: 0.3881612256  # fixed motor straight-ahead zero: 22.24 deg
+    steering_joint_sign: 1.0
+    steering_speed_erpm: 40000.0
+    steering_acceleration_erpm_s2: 40000.0
+
+iim42652_gyro:
+  ros__parameters:
+    spi_bus: 0
+    spi_device: 0
+    spi_speed_hz: 100000
+    frame_id: imu_link
+    full_scale_dps: 250.0
+    odr_hz: 100.0
+    gyro_bias_rad_s: [0.0, 0.0, 0.0]  # Replace with a current mounted-sensor calibration.
+    angular_velocity_variance: 0.0
+    integration_max_dt: 0.1
+    integration_reference_frame: imu_initial
+    raw_topic: motorcycle/imu/data_raw
+    integrated_orientation_topic: motorcycle/imu/orientation_integrated
+    angles_topic: motorcycle/imu/angles_integrated
+    angular_velocity_topic: motorcycle/imu/angular_velocity
+    filtered_angular_velocity_topic: motorcycle/imu/angular_velocity_filtered
+    reset_service: motorcycle/imu/reset_integrated_orientation
+    gyro_filter_enabled: true
+    gyro_filter_cutoff_hz: 10.0
+    integration_use_filtered_gyro: false
+
+imu_attitude_estimator:
+  ros__parameters:
+    raw_topic: motorcycle/imu/data_raw
+    data_topic: motorcycle/imu/data
+    orientation_topic: motorcycle/imu/attitude
+    rpy_topic: motorcycle/imu/rpy
+    status_topic: motorcycle/imu/attitude_status
+    correction_gain: 1.0
+    max_dt: 0.1
+    gravity_tolerance: 0.15
+    orientation_variance: 0.0  # Keep unknown until dynamic validation; arming is blocked.
+
+imu_ekf:
+  ros__parameters:
+    raw_topic: motorcycle/imu/data_raw
+    data_topic: motorcycle/imu/data
+    orientation_topic: motorcycle/imu/attitude
+    rpy_topic: motorcycle/imu/rpy
+    status_topic: motorcycle/imu/attitude_status
+    bias_topic: motorcycle/imu/gyro_bias_estimate
+    reset_service: motorcycle/imu/ekf/reset
+    max_dt: 0.1
+    gravity_tolerance: 0.15
+    gyro_noise_std_rad_s_sqrt_hz: 0.01
+    gyro_bias_random_walk_std_rad_s2_sqrt_hz: 0.0005
+    accel_direction_std: 0.05
+    initial_tilt_std_rad: 0.0872665
+    initial_yaw_std_rad: 3.14159
+    initial_bias_std_rad_s: 0.02
+    max_abs_bias_rad_s: 0.2
+    validated_for_control: false  # Keeps supervisor and LQI arming blocked.
+
+balance_controller:
+  ros__parameters:
+    control_frequency_hz: 100.0
+    imu_timeout_s: 0.05
+    steering_timeout_s: 0.05
+    speed_timeout_s: 0.15
+    safety_timeout_s: 0.10
+    imu_roll_sign: 1.0  # Verify against the mounted sensor and vehicle roll convention.
+    imu_roll_rate_sign: 1.0
+    require_orientation_covariance: true
+    imu_topic: motorcycle/imu/data
+    steering_state_topic: motorcycle/steering/state
+    speed_topic: motorcycle/speed/state
+    safety_state_topic: motorcycle/safety/state
+    mode_topic: motorcycle/supervisor/mode
+    steering_command_topic: motorcycle/steering/command
+    telemetry_topic: motorcycle/balance/telemetry
+
+motorcycle_supervisor:
+  ros__parameters:
+    supervisor_frequency_hz: 100.0
+    heartbeat_frequency_hz: 50.0
+    drive_command_frequency_hz: 20.0
+    support_command_frequency_hz: 10.0
+    target_speed_mps: 1.5
+    balance_entry_speed_mps: 1.5  # Lowest speed represented in the LQI gain table.
+    support_deploy_max_speed_mps: 0.5
+    arm_max_abs_roll_rad: 0.0872665
+    sensor_timeout_s: 0.20
+    safety_timeout_s: 0.10
+    require_orientation_covariance: true
+    imu_topic: motorcycle/imu/data
+    imu_status_topic: motorcycle/imu/attitude_status
+    steering_state_topic: motorcycle/steering/state
+    speed_topic: motorcycle/speed/state
+    support_state_topic: motorcycle/support_wheel/status
+    safety_state_topic: motorcycle/safety/state
+    mode_topic: motorcycle/supervisor/mode
+    heartbeat_topic: motorcycle/safety/heartbeat
+    speed_command_topic: motorcycle/speed/command
+    support_command_topic: motorcycle/support_wheel/command
+
+integration_mock_hardware:
+  ros__parameters:
+    state_frequency_hz: 100.0
+    speed_frequency_hz: 20.0

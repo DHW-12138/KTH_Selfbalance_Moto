@@ -1,0 +1,16 @@
+{
+  "FW": {
+    "cornering_stiffness_N_rad": 18358.689899629153,
+    "relaxation_length_at_10_m_s_m": 0.1668709446688812,
+    "relaxation_time_s": 0.016687094466888118,
+    "camber_Fy_at_0_1rad_N": -61.95536090609077,
+    "zero_slip_pneumatic_trail_m": 0.011862780780255485
+  },
+  "RW": {
+    "cornering_stiffness_N_rad": 21486.597984505614,
+    "relaxation_length_at_10_m_s_m": 0.209505073647922,
+    "relaxation_time_s": 0.0209505073647922,
+    "camber_Fy_at_0_1rad_N": -58.938502638296114,
+    "zero_slip_pneumatic_trail_m": 0.024983240443242898
+  }
+}

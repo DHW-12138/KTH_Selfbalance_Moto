@@ -1,0 +1,1 @@
+"""Placeholder motorcycle control nodes."""
